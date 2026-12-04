@@ -1,0 +1,11 @@
+Mainnet Validator Node Spec Databasing
+
+Greetings Mainnet Validators operators!
+
+In order to update internal databases on node specs not available from metrics, please fill out this form when you can.
+
+This will assist planning for future node hardware / spec requirements.
+
+https://forms.gle/S54oFBrdttynqH5BA
+
+- MF
