@@ -1,0 +1,48 @@
+MF Announcement #18
+
+Created: 2026-12-08T13:39:00Z
+
+Code Orange:
+
+OTEL COLLECTOR DECOMMISSION - MAINNET & TESTNET
+
+Greetings Node Operators,
+
+The OTEL collector (otelcol) is deprecated and no longer needed. Monad processes now expose Prometheus metrics directly:
+
+- 9143/tcp: monad-bft metrics      (curl http://localhost:9143/metrics)
+- 9144/tcp: monad-rpc metrics      (curl http://localhost:9144/metrics)
+- 9145/tcp: monad-archiver metrics (curl http://localhost:9145/metrics)
+
+The old otelcol endpoints (8888 and 8889) go away with it. If you scrape metrics, point your Prometheus / monitoring at the new ports.
+
+Actions required (all nodes):
+
+1. Remove otelcol:
+
+apt remove -y otelcol
+
+2. Remove the firewall rules opened for 8888 / 8889:
+
+#UFW
+ufw status numbered
+ufw delete allow 8888
+ufw delete allow 8889
+
+#iptables (if you added rules manually): list, then delete the matching rules
+iptables -S | grep -E '8888|8889'
+iptables -D <rule printed above, without the leading -A>
+
+Also update any host or cloud / hardware firewall rules.
+
+3. Make sure the metrics ports (9143, 9144, 9145) are NOT reachable from the public internet. Only allow your own monitoring systems.
+
+Additional action for validators:
+
+4. Make sure port 9143 (monad-bft metrics) is reachable from the Monad Foundation monitoring infrastructure:
+
+ufw insert 1 allow proto tcp from 84.32.32.227 to any port 9143
+
+Many Thanks,
+
+- MF
