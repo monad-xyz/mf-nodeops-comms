@@ -1,0 +1,22 @@
+MF Announcement #19
+
+Created: 2026-12-10T12:20:00Z
+
+Code Orange:
+
+TESTNET RELEASE ANNOUNCEMENT - v0.17.0
+
+Greetings Node Operators,
+A new release is available for all nodes on Testnet!
+
+Instructions: https://docs.monad.xyz/node-ops/upgrade-instructions/v0.17.0
+Changelogs: https://docs.monad.xyz/developer-essentials/changelog/releases#v0-17-0
+
+Notes:
+1. This release is not governed by cohorts. All testnet operators are invited to upgrade.
+2. Breaking change: The deterministic_raptorcast_rollout setting is removed and unknown node.toml keys are rejected. Please follow the instructions accordingly.
+3. Breaking change: monad-rpc now ships in a separate monad-services package. The monad package no longer provides RPC; install monad-services alongside it (step 4 in the instructions).
+
+Many Thanks,
+
+- MF
