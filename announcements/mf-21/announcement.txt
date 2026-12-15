@@ -1,0 +1,15 @@
+MF Announcement #21
+
+Created: 2026-12-15T14:47:00Z
+
+AWARENESS: Code Orange.
+
+MAINNET + TESTNET - IMPORTANT UPCOMING RELEASE  - v0.17.1
+
+Greetings Node Operators,
+A new release is going to be made available in 24 hours from this post for all nodes across both networks.
+
+This is an important release. It is strongly advised prompt action is taken once announced.
+MF requests operators set aside time and resources for this  tomorrow to complete this upgrade across all infra on both Testnet and Mainnet.
+
+- MF
