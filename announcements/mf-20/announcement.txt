@@ -1,0 +1,19 @@
+MF Announcement #20
+Created: 2026-12-15T10:30:00Z
+
+Code Green:
+Validator Delegation Program Update
+
+Dear Operators,
+The Monad Validator Delegation Program (VDP) framework has an upgrade!
+
+Visit here: https://monad.xyz/validators/program to read the new framework.
+The updated framework provides greater transparency into how Foundation evaluates delegations, taking into account factors such as geographic diversity, infrastructure diversity and ecosystem contributions.
+
+Existing VDP participants will have a three-month transition period before allocation adjustments under the new scoring framework take effect.
+
+Community discussion on the updated framework will take place this week. Stay tuned for the details + invite!
+
+Prepare any and all questions you may have for the meeting, the event will set aside enough time to go through the program in its entirety.
+
+- MF
