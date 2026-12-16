@@ -1,0 +1,21 @@
+MF Announcement #22
+
+Created: 2026-12-16T14:12:00Z
+
+Code Red:
+
+TESTNET AND MAINNET RELEASE 0.17.1 - IMMEDIATE ACTION REQUESTED
+
+Greetings all node operators across both networks, a new release is available.
+As requested yesterday, MF recommends this release is upgraded immediately.
+
+Instructions: https://docs.monad.xyz/node-ops/upgrade-instructions/v0.17.1
+Changelogs: https://docs.monad.xyz/developer-essentials/changelog/releases#v0-17-1
+
+Notes:
+This release has no expected downtime and is not governed by cohorts.
+During this migration, full nodes that don't upgrade may see delays in transaction inclusion.
+
+Many Thanks,
+
+MF
